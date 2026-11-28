@@ -61,12 +61,18 @@ a:focus-visible, button:focus-visible {
 }
 
 .site-header {
-  min-height: 88px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      min-height: 88px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
   border-bottom: 1px solid var(--line);
+      background: rgba(7, 19, 21, 0.96);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
 }
 
 .brand-lockup {
