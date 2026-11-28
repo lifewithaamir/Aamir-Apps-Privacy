@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Tic-Tac-Toe app icon</title>
+  <path fill="#F7F2E3" d="M10,2h28a8,8 0,0 1,8 8v28a8,8 0,0 1,-8 8h-28a8,8 0,0 1,-8 -8v-28a8,8 0,0 1,8 -8z"/>
+  <path fill="#E6EFDF" d="M8,8h32v32h-32z"/>
+  <path fill="none" stroke="#397F73" stroke-width="2" stroke-linecap="round" d="M18.7,10v28M29.3,10v28M10,18.7h28M10,29.3h28"/>
+  <path fill="none" stroke="#2A625A" stroke-width="3" stroke-linecap="round" d="M12.8,12.8l7,7M19.8,12.8l-7,7"/>
+  <path fill="none" stroke="#E88B6C" stroke-width="3" d="M34,28c-5,0 -5,10 0,10s5,-10 0,-10z"/>
+</svg>

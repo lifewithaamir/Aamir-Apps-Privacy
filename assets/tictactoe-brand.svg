@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Tic-Tac-Toe</title>
+  <desc id="desc">The Tic-Tac-Toe grid icon beside the game name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123c38"/><stop offset="1" stop-color="#08191b"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e6cc83" stop-opacity=".07"/><stop offset="1" stop-color="#28aa91" stop-opacity=".12"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="418" rx="32" fill="url(#bg)" stroke="#e6cc83" stroke-opacity=".32" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="416" rx="31" fill="url(#shine)"/>
+  <circle cx="1030" cy="70" r="160" fill="#28aa91" fill-opacity=".08"/>
+  <g transform="translate(78 78) scale(5.5)">
+    <path fill="#F7F2E3" d="M10,2h28a8,8 0,0 1,8 8v28a8,8 0,0 1,-8 8h-28a8,8 0,0 1,-8 -8v-28a8,8 0,0 1,8 -8z"/>
+    <path fill="#E6EFDF" d="M8,8h32v32h-32z"/>
+    <path fill="none" stroke="#397F73" stroke-width="2" stroke-linecap="round" d="M18.7,10v28M29.3,10v28M10,18.7h28M10,29.3h28"/>
+    <path fill="none" stroke="#2A625A" stroke-width="3" stroke-linecap="round" d="M12.8,12.8l7,7M19.8,12.8l-7,7"/>
+    <path fill="none" stroke="#E88B6C" stroke-width="3" d="M34,28c-5,0 -5,10 0,10s5,-10 0,-10z"/>
+  </g>
+  <text x="400" y="190" fill="#f4dc9a" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-2">Tic-Tac-Toe</text>
+  <text x="406" y="251" fill="#c2cfca" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500">Classic strategy · play offline</text>
+  <path d="M406 294h410" stroke="#e6cc83" stroke-opacity=".35"/>
+  <text x="406" y="340" fill="#aab9b4" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">AAMIR APPS · GAME PRIVACY</text>
+</svg>

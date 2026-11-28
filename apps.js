@@ -1,6 +1,14 @@
 (() => {
   const apps = [
     {
+      name: "Tic-Tac-Toe",
+      slug: "tictactoe",
+      description: "An offline-friendly Android game with player profiles, stage progression, and local scores.",
+      publishedAt: "2026-11-28",
+      icon: "./assets/tictactoe-icon.svg",
+      policy: "./apps/tictactoe/",
+    },
+    {
       name: "WhatsWeb Pro",
       slug: "whatsweb-pro",
       description: "An independent WhatsApp Web companion with optional on-device notification history and utility controls.",
