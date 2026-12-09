@@ -167,8 +167,8 @@
         </p>
         <p>
           Security records have separate cleanup windows: sessions expire after 30 days,
-          revoked sessions are removed by scheduled cleanup, registration signals expire after 24 hours, and
-          inactive failed-login signals are removed by scheduled cleanup. Local app data
+          revoked sessions older than 30 days are removed by scheduled cleanup, registration
+          signals expire after 24 hours, and inactive failed-login signals are removed by scheduled cleanup. Local app data
           remains until the app flow removes it or you clear app/browser storage.
         </p>
 
