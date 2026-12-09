@@ -9,6 +9,14 @@
       policy: "./apps/ludo4d-unique/",
     },
     {
+      name: "Word Magic",
+      slug: "word-magic",
+      description: "An offline-first Android word game with a locally saved profile, progress, coins, and optional ads.",
+      publishedAt: "2026-12-09",
+      icon: "./assets/word-magic-icon.png",
+      policy: "./apps/word-magic/",
+    },
+    {
       name: "Tic-Tac-Toe",
       slug: "tictactoe",
       description: "An offline-friendly Android game with player profiles, stage progression, and local scores.",
