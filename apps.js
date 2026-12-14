@@ -1,6 +1,14 @@
 (() => {
   const apps = [
     {
+      name: "Recall Pulse",
+      slug: "recall-pulse",
+      description: "An offline-first memory game with 20 stages, locally saved progress, themes, and Google ads.",
+      publishedAt: "2026-12-14",
+      icon: "./assets/recall-pulse-icon.png",
+      policy: "./apps/recall-pulse/",
+    },
+    {
       name: "Ludo 4D Unique",
       slug: "ludo4d-unique",
       description: "A portrait-first multiplayer Ludo game with online matches, local offline play, friends, virtual coins, and optional match voice.",
