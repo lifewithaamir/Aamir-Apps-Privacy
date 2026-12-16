@@ -9,12 +9,12 @@
       policy: "./apps/recall-pulse/",
     },
     {
-      name: "Ludo 4D Unique",
-      slug: "ludo4d-unique",
+      name: "NextGen Ludo",
+      slug: "nextgenludo",
       description: "A portrait-first multiplayer Ludo game with online matches, local offline play, friends, virtual coins, and optional match voice.",
-      publishedAt: "2026-12-09",
-      icon: "./assets/ludo4d-unique-icon.webp",
-      policy: "./apps/ludo4d-unique/",
+      publishedAt: "2026-12-16",
+      icon: "./assets/nextgenludo-mark.png",
+      policy: "./apps/nextgenludo/",
     },
     {
       name: "Word Magic",
