@@ -4,10 +4,10 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#08191b">
-        <meta name="description" content="Privacy policy for OpticTouch Screen Lock, an Android Touch + Swipe companion with optional intruder protection and Google Mobile Ads test units.">
+        <meta name="description" content="Privacy policy for OpticTouch Screen Lock, including optional intruder photos, Android foreground services, local storage, and Google Mobile Ads test units.">
         <meta property="og:type" content="article">
         <meta property="og:title" content="OpticTouch Screen Lock Privacy Policy">
-        <meta property="og:description" content="How OpticTouch handles on-device settings, optional intruder photos, notification counts, and Google Mobile Ads test requests.">
+        <meta property="og:description" content="How OpticTouch handles local settings, optional still-photo capture, persistent lock service, notification counts, and Google Mobile Ads test requests.">
         <meta property="og:url" content="https://lifewithaamir.github.io/Aamir-Apps-Privacy/apps/optictouch-screen-lock/">
         <meta property="og:image" content="https://lifewithaamir.github.io/Aamir-Apps-Privacy/assets/optictouch-screen-lock-icon.png">
         <link rel="canonical" href="https://lifewithaamir.github.io/Aamir-Apps-Privacy/apps/optictouch-screen-lock/">
@@ -73,14 +73,19 @@
               recorded or sent to a server.
             </p>
             <p>
-              Silent Selfie is also optional. It requires your explicit setting, Android camera
-              permission, and an active 24-hour All-Access pass. When enabled, the front camera
-              may capture a photo after the configured number of failed swipes (2 to 5). Photos
-              are kept in OpticTouch's private app files; the app does not upload them to an
-              Aamir Apps server. You can review and delete individual photos or clear all photos
-              in the app's gallery. App settings and photos are removed when you clear app data
-              or uninstall, subject to Android's device behavior.
-            </p>
+              Silent Selfie is optional and off by default. It requires your explicit setting,
+                  Android Camera permission, and an active 24-hour All-Access pass. The camera
+                  foreground-service permission (<code>FOREGROUND_SERVICE_CAMERA</code>) supports
+                  on-demand front-camera still capture. When your configured limit of 2 to 5 failed
+                  swipes is first reached in an active lock-overlay session, OpticTouch attempts at
+                  most one low-light photo for that session. The camera is opened for this still
+                  capture; no continuous video recording or streaming occurs. Successful photos stay
+                  on the device in OpticTouch's private app files and appear in the app's own gallery;
+                  they are not written to the shared Android Photos/Gallery and are not uploaded to an
+                  Aamir Apps server. You can review and delete photos in the app's gallery while an
+                  active pass is available. App settings and photos are removed when you clear app
+                  data or uninstall, subject to Android's device behavior.
+                </p>
             <p>
               Android's camera privacy indicator and the camera-service notification remain
               active during camera use. Android or your device manufacturer may also play a
@@ -89,12 +94,27 @@
               accordance with local law.
             </p>
 
+                    <h2>Persistent lock foreground service</h2>
+            <p>
+              When you enable the background lock service and grant the required Overlay and
+              notification access, OpticTouch uses Android's persistent special-use foreground
+              service, declared with <code>FOREGROUND_SERVICE_SPECIAL_USE</code>. An ongoing
+              notification shows while the service runs. It keeps your user-enabled lock overlay
+              armed through screen off/on events, requests a sticky restart, and attempts to
+              restore the saved lock after a reboot, app update, or when Android reports that the
+              app task was removed from Recents. Recovery is best-effort: Android or device-maker
+              background limits, a force-stop, revoked permissions, or turning the feature off
+              can prevent the service from restarting. Android's built-in secure lock remains
+              your device-security boundary. Ads are never shown on the lock or ambient overlay.
+            </p>
+
             <h2>Notifications and permissions</h2>
             <p>
-              The app can post a notification for its user-enabled background lock service and
-              local pass reminders. If you grant optional Notification Access, OpticTouch checks
-              the number of active notifications to show an indicator. It does not read, save,
-              or upload notification titles or message text.
+              The user-enabled lock foreground service posts an ongoing notification while it
+                  runs, and the app can post local pass reminders. During camera use, the camera-service
+                  notification and Android's camera privacy indicator remain visible. If you grant
+                  optional Notification Access, OpticTouch checks the number of active notifications
+                  to show an indicator; it does not read, save, or upload notification titles or text.
             </p>
             <ul>
               <li>Overlay access displays the companion screen when you enable the lock feature.</li>
