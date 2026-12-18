@@ -1,6 +1,14 @@
 (() => {
   const apps = [
     {
+      name: "OpticTouch Screen Lock",
+      slug: "optictouch-screen-lock",
+      description: "A Touch + Swipe Android lock companion with optional intruder protection and on-device selfie capture.",
+      publishedAt: "2026-12-18",
+      icon: "./assets/optictouch-screen-lock-icon.png",
+      policy: "./apps/optictouch-screen-lock/",
+    },
+    {
       name: "Recall Pulse",
       slug: "recall-pulse",
       description: "An offline-first memory game with 20 stages, locally saved progress, themes, and Google ads.",
