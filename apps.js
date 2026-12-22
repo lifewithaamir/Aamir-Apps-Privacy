@@ -20,8 +20,9 @@
       name: "NextGen Ludo",
       slug: "nextgenludo",
       description: "A portrait-first multiplayer Ludo game with online matches, local offline play, friends, virtual coins, and optional match voice.",
-      publishedAt: "2026-12-16",
-      icon: "./assets/nextgenludo-mark.png",
+      publishedAt: "2026-12-22",
+      icon: "./assets/nextgenludo-logo.jpg",
+      iconAlt: "Official NextGen Ludo full logo with its gold emblem and wordmark",
       policy: "./apps/nextgenludo/",
     },
     {
@@ -82,7 +83,7 @@
     const icon = document.createElement("img");
     icon.className = "app-card-icon";
     icon.src = app.icon;
-    icon.alt = `${app.name} app icon`;
+    icon.alt = app.iconAlt || `${app.name} app icon`;
     icon.width = 64;
     icon.height = 64;
     icon.loading = "lazy";
