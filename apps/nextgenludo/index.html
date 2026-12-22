@@ -4,18 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#08191b">
-    <meta name="description" content="Privacy policy for NextGen Ludo (com.aamirdev.ludo4dunique), published by CH Aamir Habib. Learn about online game data, account controls, optional voice, and test-only ads.">
+    <meta name="description" content="Privacy policy for NextGen Ludo (Android package com.aamirdev.nextgenludo), published by CH Aamir Habib. Learn how the game handles account, match, voice, advertising, and virtual-coin data.">
     <meta property="og:title" content="NextGen Ludo Privacy Policy | Aamir Apps">
     <meta property="og:description" content="How NextGen Ludo handles account, multiplayer, social, voice, and virtual-coin data.">
-    <meta property="og:image" content="https://lifewithaamir.github.io/Aamir-Apps-Privacy/assets/nextgenludo-mark.png">
+    <meta property="og:image" content="https://lifewithaamir.github.io/Aamir-Apps-Privacy/assets/nextgenludo-logo.jpg">
     <link rel="canonical" href="https://lifewithaamir.github.io/Aamir-Apps-Privacy/apps/nextgenludo/">
     <title>NextGen Ludo Privacy Policy | Aamir Apps</title>
     <link rel="icon" href="../../assets/aamir-apps-privacy-mark.jpg" type="image/jpeg">
-    <link rel="stylesheet" href="../../site.css?v=20261209-2">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
-    <style>.nextgen-wordmark{display:flex;flex-direction:column;gap:0;line-height:.92}.nextgen-name-nextgen{font:800 .82em/1 Orbitron,sans-serif;letter-spacing:.1em;color:#e5c778;text-shadow:0 1px 2px #121925}.nextgen-name-ludo{font:600 .82em/1 Rajdhani,sans-serif;letter-spacing:.25em;color:#f2dfab}</style>
+    <link rel="stylesheet" href="../../site.css?v=20261222-1">
     <script src="../../site-interactions.js" defer></script>
   </head>
   <body>
@@ -33,30 +29,29 @@
     <main class="policy-shell">
       <a class="back-link" href="../../">← All apps</a>
       <section class="policy-hero" aria-labelledby="policy-title">
-        <div class="policy-brand policy-brand--whatsweb">
-          <img class="policy-brand-icon" src="../../assets/nextgenludo-mark.png" alt="NextGen Ludo official app logo" width="132" height="132">
+        <div class="policy-brand policy-brand--nextgenludo">
+          <img class="policy-brand-icon" src="../../assets/nextgenludo-logo.jpg" alt="Official NextGen Ludo full logo with a gold Ludo emblem and wordmark" width="1024" height="1024">
           <div class="policy-brand-copy">
-            <p class="policy-brand-name nextgen-wordmark"><span class="nextgen-name-nextgen">NEXTGEN</span><span class="nextgen-name-ludo">LUDO</span></p>
+            <p class="policy-brand-name">NextGen Ludo</p>
             <p class="policy-brand-description">Multiplayer Ludo for Android</p>
             <p class="policy-brand-kicker">AAMIR APPS · PRIVACY</p>
           </div>
         </div>
         <div class="policy-title-row">
-          <img src="../../assets/nextgenludo-mark.png" alt="" width="68" height="68">
           <h1 id="policy-title">NextGen Ludo Privacy Policy</h1>
         </div>
-        <p class="updated-date">Effective date: December 16, 2026 · Last updated: December 16, 2026</p>
+        <p class="updated-date">Effective date: December 22, 2026 · Last updated: December 22, 2026</p>
       </section>
 
       <article class="policy-content">
         <aside class="policy-callout">
-          This page describes the current app and service behavior for general information; it is not legal advice or a statement of Google Play approval. Some production details, including a verified privacy contact and public account-deletion request page, are not configured yet.
+          This page describes the current app and service behavior for general information; it is not legal advice or a statement of Google Play approval. Account deletion is available in the app under Settings; a separate public web deletion-request form is not provided.
         </aside>
 
         <h2>Who we are</h2>
         <p>
           NextGen Ludo is an Android and web-based Ludo game published by CH Aamir Habib.
-          The Android application ID is <code>com.aamirdev.ludo4dunique</code>. The game
+          The Android application ID is <code>com.aamirdev.nextgenludo</code>. The game
           includes local offline play, online matchmaking and private rooms, player profiles,
           friends, match history, virtual coins, cosmetics, and optional voice during online
           matches. Offline play can be started without signing in. Online accounts and saved
@@ -111,9 +106,10 @@
           network signal and the random installation ID, with a 24-hour expiry. After three
           failed login attempts for the same network signal and player ID, a randomized
           8–12-hour cooldown applies. These controls store keyed HMACs rather than raw IP
-          addresses or installation IDs in the game database. App request logs omit IP
-          addresses, request bodies, and authentication or cookie headers. The hosting
-          provider may separately process operational network metadata.
+          addresses or installation IDs in the game database. App request logs contain a
+          request ID, method, path without query parameters, response status, and timing;
+          they omit request IP addresses, request bodies, and authentication or cookie
+          headers. Hosting providers may separately process operational network metadata.
         </p>
 
         <h2>Voice, microphone, and speech</h2>
@@ -128,7 +124,7 @@
           uploaded.
         </p>
 
-        <h2>Advertising and other providers</h2>
+        <h2>Advertising, analytics, and hosting</h2>
         <p>
           Live production ad requests and monetized production ad units are disabled in the
           current build. Android debug/test builds can request only Google's official test
@@ -147,27 +143,32 @@
           build; this policy does not assume that packaging the SDK alone means no processing.
         </p>
         <p>
-          No analytics SDK or analytics service is connected. The game API is hosted on
-          Replit; the hosting provider may independently process technical information
-          needed to operate its platform.
+          No analytics SDK or analytics service is connected to the game. The game API
+          runs on Northflank and its PostgreSQL database is hosted by Aiven. Each provider
+          may process technical or operational information needed to operate its service
+          under its own privacy policy.
         </p>
 
         <h2>Retention and account deletion</h2>
         <p>
-          Active account and game records have no configured general expiry. You can start
+          Player account and lifetime-progress records have no general expiry while the
+          account remains active. You can start
           account deletion in the app under <strong>Settings</strong> and confirm by typing
           <strong>DELETE</strong>. This removes your login and profile, wallet, progress,
           cosmetics, friend relationships and requests, blocks, reports, claim state,
           sessions, and matchmaking entries.
         </p>
         <p>
-          Completed match outcomes, minimal seat-level match/action records, and minimized
-          coin-ledger entries remain in anonymous form and are no longer shown as your
-          history. Active match seats are handed to House AI; room PIN and country/region
-          details are removed where the deletion flow specifies. Anonymous match and ledger
-          records have no configured general expiry. A deletion receipt containing a random
-          request ID, completion time, and aggregate record counts also has no configured
-          expiry.
+          When an account is deleted, its player ID is removed from retained match-result
+          rows. Coin-ledger entries are minimized by removing the player link and balance
+          snapshot and clearing entry details; these anonymized records are not shown as
+          account history and have no configured general expiry. Completed-match room,
+          seat, action, and history details are scheduled for cleanup 24 hours after a
+          match finishes, in batches, when the production retention job is enabled.
+          Deleting an account hands its active match seats to House AI and clears the
+          associated room owner, PIN, and country/region details. A deletion audit keeps
+          a random request ID, completion timestamp, and aggregate record counts; no
+          expiry is configured for that audit.
         </p>
         <p>
           Security records have separate cleanup windows: sessions expire after 30 days,
@@ -176,13 +177,13 @@
           remains until the app flow removes it or you clear app/browser storage.
         </p>
 
-        <h2>Privacy requests and contact status</h2>
+        <h2>Privacy requests and contact</h2>
         <p>
-          Account deletion is available in the app's Settings. A separate public
-          web-based deletion-request page and a verified public privacy contact have not
-          been configured. No email address or unverified support handle is being presented
-          here as a confirmed contact route. This page should be updated when the publisher
-          confirms a public privacy contact and external deletion-request process.
+          For privacy questions or requests, email the verified support contact at
+          <a href="mailto:support@ludo.aamirdev.com">support@ludo.aamirdev.com</a>.
+          To delete an account, use the in-app Settings flow and type
+          <strong>DELETE</strong> to confirm. A separate public web deletion-request form
+          is not available.
         </p>
 
         <h2>Changes to this policy</h2>
@@ -192,9 +193,9 @@
           available at this address.
         </p>
         <aside class="policy-callout">
-          This policy applies only to NextGen Ludo. Google, Replit, and other providers
-          handle information under their own policies. Review the final app build and
-          publisher contact details before relying on this page for a store listing.
+          This policy applies only to NextGen Ludo. Google, Northflank, Aiven, and other
+          providers handle information under their own policies. This page is not a
+          statement of legal advice or Google Play approval.
         </aside>
       </article>
     </main>
