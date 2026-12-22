@@ -259,13 +259,14 @@ h1 {
 }
 
 .app-card-icon {
-  width: 64px;
-  height: 64px;
+  width: 76px;
+  height: 76px;
   flex: 0 0 auto;
   border: 1px solid rgba(230, 204, 131, 0.42);
-  border-radius: 18px;
-  background: #074b46;
-  object-fit: cover;
+  border-radius: 16px;
+  padding: 2px;
+  background: #0a0f18;
+  object-fit: contain;
 }
 
 .app-card h3 { margin: 0; font-size: 1.14rem; line-height: 1.25; }
@@ -362,7 +363,7 @@ h1 {
   object-position: center 42%;
     }
 
-    .policy-brand--whatsweb {
+    .policy-brand--nextgenludo {
       position: relative;
       min-height: 210px;
       max-height: none;
@@ -376,7 +377,7 @@ h1 {
         linear-gradient(118deg, #174a40 0%, #123b36 48%, #102b2d 100%);
     }
 
-    .policy-brand--whatsweb::after {
+    .policy-brand--nextgenludo::after {
       content: "";
       position: absolute;
       top: -105px;
@@ -389,25 +390,27 @@ h1 {
       pointer-events: none;
     }
 
-    .policy-brand--whatsweb .policy-brand-icon {
+    .policy-brand--nextgenludo .policy-brand-icon {
       position: relative;
       z-index: 1;
-      width: clamp(96px, 13vw, 132px);
-      height: clamp(96px, 13vw, 132px);
+      width: clamp(100px, 16vw, 156px);
+      height: clamp(100px, 16vw, 156px);
       flex: 0 0 auto;
+      padding: 4px;
       border: 1px solid rgba(244, 220, 154, 0.7);
-      border-radius: 24px;
-      object-fit: cover;
+      border-radius: 18px;
+      background: #0a0f18;
+      object-fit: contain;
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28), 0 0 24px rgba(230, 204, 131, 0.13);
     }
 
-    .policy-brand--whatsweb .policy-brand-copy {
+    .policy-brand--nextgenludo .policy-brand-copy {
       position: relative;
       z-index: 1;
       min-width: 0;
     }
 
-    .policy-brand--whatsweb .policy-brand-name {
+    .policy-brand--nextgenludo .policy-brand-name {
       margin: 0 0 0.35rem;
       color: var(--gold-bright);
       font-size: clamp(1.8rem, 4.3vw, 3rem);
@@ -416,13 +419,13 @@ h1 {
       line-height: 1.05;
     }
 
-    .policy-brand--whatsweb .policy-brand-description {
+    .policy-brand--nextgenludo .policy-brand-description {
       margin: 0;
       color: #d3ded8;
       font-size: clamp(0.9rem, 1.8vw, 1.08rem);
     }
 
-    .policy-brand--whatsweb .policy-brand-kicker {
+    .policy-brand--nextgenludo .policy-brand-kicker {
       margin: 1rem 0 0;
       padding-top: 0.8rem;
       border-top: 1px solid rgba(244, 220, 154, 0.22);
@@ -583,11 +586,11 @@ h1 {
   .policy-shell { width: min(100% - 28px, 900px); margin-top: 22px; }
   .policy-hero, .policy-content { border-radius: 19px; }
   .policy-brand { max-height: 225px; }
-      .policy-brand--whatsweb { min-height: 156px; gap: 16px; padding: 18px; }
-      .policy-brand--whatsweb .policy-brand-icon { width: 76px; height: 76px; border-radius: 18px; }
-      .policy-brand--whatsweb .policy-brand-name { font-size: clamp(1.45rem, 6vw, 1.85rem); }
-      .policy-brand--whatsweb .policy-brand-description { font-size: 0.84rem; }
-      .policy-brand--whatsweb .policy-brand-kicker { margin-top: 0.72rem; padding-top: 0.62rem; font-size: 0.56rem; letter-spacing: 0.15em; }
+       .policy-brand--nextgenludo { min-height: 156px; gap: 16px; padding: 18px; }
+       .policy-brand--nextgenludo .policy-brand-icon { width: clamp(96px, 27vw, 120px); height: clamp(96px, 27vw, 120px); border-radius: 16px; }
+       .policy-brand--nextgenludo .policy-brand-name { font-size: clamp(1.45rem, 6vw, 1.85rem); }
+       .policy-brand--nextgenludo .policy-brand-description { font-size: 0.84rem; }
+       .policy-brand--nextgenludo .policy-brand-kicker { margin-top: 0.72rem; padding-top: 0.62rem; font-size: 0.56rem; letter-spacing: 0.15em; }
       .policy-title-row { align-items: flex-start; gap: 12px; }
   .policy-title-row img { width: 56px; height: 56px; border-radius: 15px; }
   .back-to-top { right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); width: 44px; height: 44px; border-radius: 14px; }
