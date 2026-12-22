@@ -1,6 +1,14 @@
 (() => {
   const apps = [
     {
+      name: "Sheru Hustle",
+      slug: "sheru-hustle",
+      description: "An offline-first 3D Android runner with locally saved progress and optional Google test ads.",
+      publishedAt: "2026-12-22",
+      icon: "./assets/sheru-hustle-icon.png",
+      policy: "./apps/sheru-hustle/",
+    },
+    {
       name: "OpticTouch Screen Lock",
       slug: "optictouch-screen-lock",
       description: "A Touch + Swipe Android lock companion with optional intruder protection and on-device selfie capture.",
