@@ -29,8 +29,8 @@
       slug: "nextgenludo",
       description: "A portrait-first multiplayer Ludo game with online matches, local offline play, friends, virtual coins, and optional match voice.",
       publishedAt: "2026-12-22",
-      icon: "./assets/nextgenludo-logo.jpg",
-      iconAlt: "Official NextGen Ludo full logo with its gold emblem and wordmark",
+      icon: "./assets/nextgenludo-logo.jpg?v=20261229-1",
+      iconAlt: "Official NextGen Ludo logo with glowing blue NextGen lettering, a game board, and gold Ludo lettering",
       policy: "./apps/nextgenludo/",
     },
     {
