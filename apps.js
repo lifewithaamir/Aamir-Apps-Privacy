@@ -1,6 +1,14 @@
 (() => {
   const apps = [
     {
+        name: "Tile Sort 3D",
+        slug: "tile-sort-3d",
+        description: "An offline-first Android tile-sorting puzzle with locally saved progress and Google Mobile Ads test ads.",
+        publishedAt: "2027-01-01",
+        icon: "./assets/tile-sort-3d-icon.png",
+        policy: "./apps/tile-sort-3d/",
+      },
+        {
       name: "MagicSlate",
       slug: "magic-slate",
       description: "An offline-first Android drawing and coloring app with drawings, local rewards, and saved progress.",
