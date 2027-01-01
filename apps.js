@@ -1,6 +1,14 @@
 (() => {
   const apps = [
     {
+      name: "MagicSlate",
+      slug: "magic-slate",
+      description: "An offline-first Android drawing and coloring app with drawings, local rewards, and saved progress.",
+      publishedAt: "2027-01-01",
+      icon: "./assets/magic-slate-icon.webp",
+      policy: "./apps/magic-slate/",
+    },
+    {
       name: "Sheru Hustle",
       slug: "sheru-hustle",
       description: "An offline-first 3D Android runner with locally saved progress and optional Google test ads.",
